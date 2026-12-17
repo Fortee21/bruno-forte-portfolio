@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle preditivo de uma microrrede | Bruno Forte</title>
+  <meta name="author" content="Bruno Forte de Lunardi Pinto">
+  <meta name="description" content="Vale a pena guardar a energia solar de agora para a noite? A resposta depende do consumo previsto, da tarifa e do desgaste da bateria a cada ciclo.">
+  <meta name="theme-color" content="#f1f6ff">
+  <link rel="canonical" href="https://fortee21.github.io/bruno-forte-portfolio/projetos/microrrede.html">
+  <meta property="og:url" content="https://fortee21.github.io/bruno-forte-portfolio/projetos/microrrede.html">
+  <meta property="og:site_name" content="Bruno Forte">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Controle preditivo de uma microrrede | Bruno Forte">
+  <meta property="og:description" content="Vale a pena guardar a energia solar de agora para a noite? A resposta depende do consumo previsto, da tarifa e do desgaste da bateria a cada ciclo.">
+  <meta property="og:image" content="https://fortee21.github.io/bruno-forte-portfolio/assets/social.jpg">
+  <meta property="og:image:alt" content="Bruno Forte | Engenharia de controle, eletrônica e IA aplicada">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Controle preditivo de uma microrrede","description":"Vale a pena guardar a energia solar de agora para a noite? A resposta depende do consumo previsto, da tarifa e do desgaste da bateria a cada ciclo.","author":{"@type":"Person","name":"Bruno Forte de Lunardi Pinto"},"inLanguage":"pt-BR","url":"https://fortee21.github.io/bruno-forte-portfolio/projetos/microrrede.html","image":"https://fortee21.github.io/bruno-forte-portfolio/assets/social.jpg"}</script>
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a href="#conteudo" class="skip">Pular para o conteúdo</a>
+    <header id="inicio">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html" aria-label="Bruno Forte — Página inicial"><svg aria-hidden="true" viewBox="0 0 40 36"><path d="M2 18h6L14 5l8 26 6-20 4 7h6" fill="none" stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Bruno Forte</a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu<svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        <nav id="nav" aria-label="Principal">
+          <a href="../index.html#projetos" >Projetos</a>
+          <a href="../index.html#trajetoria" >Trajetória</a>
+          <a href="../index.html#publicacao" >Publicação</a>
+          <a href="#contato" class="contact-link"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Contato</a>
+        </nav>
+      </div>
+    </header>
+  <main id="conteudo">
+        <article class="case">
+          <div class="tint">
+            <div class="wrap case-intro">
+              <div>
+                <a href="../index.html#projetos" class="text-link">Todos os projetos</a>
+                <p class="label">INCT CAPE · UFSC · Controle e otimização</p>
+                <h1>Controle preditivo de uma microrrede</h1>
+                <p class="lead">Vale a pena guardar a energia solar de agora para a noite? A resposta depende do consumo previsto, da tarifa e do desgaste da bateria a cada ciclo.</p>
+              </div>
+              <figure>
+      <a class="enlarge" href="../assets/laboratoire-microreseau.webp" aria-label="Ampliar imagem — Bancada com baterias, inversor e emuladores das fontes solar e eólica."><img src="../assets/laboratoire-microreseau.webp" alt="Bancada com baterias, inversor e emuladores das fontes solar e eólica." width="822" height="487" loading="eager" decoding="async"><span><svg aria-hidden="true" class="icon zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6M7.5 10.5h6M10.5 7.5v6"/></svg></span></a>
+      <figcaption>Bancada da microrrede no laboratório da UFSC, com baterias e emuladores de geração renovável.</figcaption>
+    </figure>
+            </div>
+          </div>
+          <div class="wrap case-body">
+          <section class="chapter">
+            <h2>Decidir quando usar cada recurso</h2>
+            <div>
+              <p>Na iniciação científica no INCT CAPE, desenvolvi em Python um controlador supervisório para a microrrede. O algoritmo decide quando carregar ou descarregar a bateria e em que horário acionar as cargas flexíveis.</p>
+<p>Organizei as séries de geração solar e demanda com pandas e formulei o problema de otimização no CVXPY. As potências são variáveis contínuas. Já a decisão de ligar uma carga em um intervalo é discreta. Essa combinação levou a uma formulação de programação inteira mista.</p>
+              
+              
+              
+              
+              
+              
+            </div>
+          </section>
+<section class="chapter">
+            <h2>Recalcular o plano com novas medições</h2>
+            <div>
+              <p>O controle preditivo baseado em modelo (MPC) calcula uma sequência de decisões para as próximas horas e aplica a primeira delas. Quando chegam novas medições, o controlador atualiza o estado da bateria e refaz o plano.</p>
+<p>Incluí o custo de degradação da bateria para que o algoritmo levasse em conta o desgaste ao avaliar uma possível economia na tarifa.</p>
+              
+              <figure>
+      <a class="enlarge" href="../assets/painel.webp" aria-label="Ampliar imagem — Interface de supervisão com as curvas de potência e carga da microrrede."><img src="../assets/painel.webp" alt="Interface de supervisão com as curvas de potência e carga da microrrede." width="885" height="501" loading="lazy" decoding="async"><span><svg aria-hidden="true" class="icon zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6M7.5 10.5h6M10.5 7.5v6"/></svg></span></a>
+      <figcaption>Interface de supervisão usada no projeto da microrrede.</figcaption>
+    </figure>
+              
+              
+              
+              
+            </div>
+          </section>
+<section class="chapter">
+            <h2>Quanto confiar no modelo da bateria?</h2>
+            <div>
+              <p>A equipe alimentou o modelo com a potência medida na bancada e comparou a estimativa do estado de carga com os valores registrados pelo sistema de gerenciamento da bateria. O erro absoluto médio foi de cerca de 0,69 ponto percentual.</p>
+              
+              <figure>
+      <a class="enlarge" href="../assets/soc.webp" aria-label="Ampliar imagem — Estado de carga medido em azul e simulado em verde ao longo de sucessivos ciclos de bateria."><img src="../assets/soc.webp" alt="Estado de carga medido em azul e simulado em verde ao longo de sucessivos ciclos de bateria." width="1345" height="678" loading="lazy" decoding="async"><span><svg aria-hidden="true" class="icon zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6M7.5 10.5h6M10.5 7.5v6"/></svg></span></a>
+      <figcaption>Validação em malha aberta. As diferenças são mais visíveis perto de alguns picos de carga.</figcaption>
+    </figure>
+              
+              
+              <p>Também comparamos três estratégias em um mesmo cenário simulado. O custo foi de R$ 39,32 com o MPC, R$ 41,14 com a estratégia de priorizar a venda de energia e R$ 50,78 com a heurística de referência. Os valores se aplicam a esse cenário de simulação.</p>
+              
+            </div>
+          </section>
+          </div>
+        </article>
+        <nav class="wrap sequence" aria-label="Navegação entre projetos">
+          <a class="text-link" href="../index.html#projetos">Todos os projetos</a>
+          <a class="next" href="hidrogenio.html"><span>Próximo projeto</span>Eficiência de um eletrolisador</a>
+        </nav>
+        <dialog aria-label="Ampliar imagem">
+          <div class="modal-actions"><a class="text-link" target="_blank" rel="noopener">Abrir imagem original</a><button type="button" autofocus>Fechar<svg aria-hidden="true" class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+          <img alt="" src="../assets/laboratoire-microreseau.webp">
+          <p></p>
+        </dialog>
+      </main>
+  <footer id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div><h2>Contato</h2>
+          <a class="email" href="mailto:brunoforte.lp@gmail.com">brunoforte.lp@gmail.com</a>
+          <div class="social"><a href="https://www.linkedin.com/in/bruno-forte-294a33240/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+          <div class="resumes"><a class="doc" href="../assets/cv-bruno-fr.pdf" type="application/pdf" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2z M14 2v6h5 M9 12h6 M9 16h6"/></svg><span>Currículo em francês</span><small>PDF · 44 KB</small></a><a class="doc" href="../assets/cv-bruno-en.pdf" type="application/pdf" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2z M14 2v6h5 M9 12h6 M9 16h6"/></svg><span>Currículo em inglês</span><small>PDF · 43 KB</small></a></div>
+        </div>
+        <div class="end"><span>Bruno Forte de Lunardi Pinto</span><a href="#inicio">Voltar ao topo</a></div>
+      </div>
+    </footer>
+</body>
+</html>
